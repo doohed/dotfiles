@@ -4,7 +4,7 @@
 # original. nvim follows this line (see nvim/lua/config/ghostty.lua).
 # Dark themes that also pair well with glass: "Catppuccin Mocha",
 # "TokyoNight Storm", "Kanagawa Wave", "Nord".
-theme = "Noctis Obscuro"
+theme = "Afterglow"
 
 # Liquid glass (macOS 26+).
 #
@@ -21,10 +21,10 @@ theme = "Noctis Obscuro"
 #                        photo with nothing in between.
 #
 # NOTE: only understood by a build from source; stable 1.3.1 will warn.
-macos-liquid-glass = true
-background-blur    = macos-glass-clear
-background-opacity = 0.8
-background = #000000
+#macos-liquid-glass = true
+#background-blur    = macos-glass-clear
+#background-opacity = 0.9
+#background = #000000
 
 # Blur behind the window, on top of which the glass rim still refracts.
 # Glass only bends light at the EDGE of its shape, so the middle stays
@@ -32,7 +32,7 @@ background = #000000
 # higher blurs more but costs performance.
 # The blur is uniform across the window -- the edges just keep the glass
 # highlight drawn over it.
-macos-liquid-glass-blur = 20
+macos-liquid-glass-blur = 5
 
 font-family = "JetBrainsMono Nerd Font Mono"
 font-size = 13

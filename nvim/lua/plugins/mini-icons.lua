@@ -36,6 +36,15 @@ return {
       },
     },
     init = function()
+      -- lazy.nvim doesn't merge `init` across specs — this one replaces
+      -- LazyVim's, so its nvim-web-devicons shim has to be repeated here.
+      -- Without it Snacks (explorer, picker) finds no icon provider while
+      -- mini.icons is still unloaded, and every file gets the generic glyph.
+      package.preload["nvim-web-devicons"] = function()
+        require("mini.icons").mock_nvim_web_devicons()
+        return package.loaded["nvim-web-devicons"]
+      end
+
       -- A link rather than a colour, so this file never has to know the
       -- palette — and so it keeps working for Black Metal and anything else
       -- ghostty is set to, not just the two hand-built themes.

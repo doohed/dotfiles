@@ -17,9 +17,10 @@ return {
 
   -- Host for the palettes that have no neovim plugin of their own, each
   -- registered as an extra tokyonight style and each built in lua/config/:
-  -- cobalt2.lua, hacktober.lua, atlas_ragnarok.lua, noctis_obscuro.lua. Set
-  -- ghostty to `theme = Cobalt2`, `theme = Hacktober`, `theme = "Atlas
-  -- Ragnarok"` or `theme = "Noctis Obscuro"` and the matching one loads.
+  -- cobalt2.lua, hacktober.lua, atlas_ragnarok.lua, noctis_obscuro.lua,
+  -- afterglow.lua. Set ghostty to `theme = Cobalt2`, `theme = Hacktober`,
+  -- `theme = "Atlas Ragnarok"`, `theme = "Noctis Obscuro"` or
+  -- `theme = Afterglow` and the matching one loads.
   {
     "folke/tokyonight.nvim",
     lazy = false,

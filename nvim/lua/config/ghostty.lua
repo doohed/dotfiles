@@ -39,6 +39,8 @@ local aliases = {
   -- of ghostty's eleven Noctis variants, a near-black teal.
   ["atlas ragnarok"] = "atlas-ragnarok",
   ["noctis obscuro"] = "noctis-obscuro",
+  -- Also shipped by ghostty: neutral charcoal, red keywords, gold functions.
+  ["afterglow"] = "afterglow",
   -- The plain "Black Metal" ghostty theme is its own palette upstream (dusty
   -- rose accents); darkthrone is the closest thing the plugin ships.
   ["black metal"] = "black-metal:darkthrone",
@@ -82,6 +84,10 @@ end
 
 loaders["noctis-obscuro"] = function()
   require("config.noctis_obscuro").load(TRANSPARENT)
+end
+
+loaders["afterglow"] = function()
+  require("config.afterglow").load(TRANSPARENT)
 end
 
 --- Read the active theme out of ghostty's config.
