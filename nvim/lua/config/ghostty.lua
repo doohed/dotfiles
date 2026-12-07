@@ -41,6 +41,9 @@ local aliases = {
   ["noctis obscuro"] = "noctis-obscuro",
   -- Also shipped by ghostty: neutral charcoal, red keywords, gold functions.
   ["afterglow"] = "afterglow",
+  -- Also shipped by ghostty, and the one light theme here: cream tape label,
+  -- walnut text, rust keywords.
+  ["cassette tape"] = "cassette-tape",
   -- The plain "Black Metal" ghostty theme is its own palette upstream (dusty
   -- rose accents); darkthrone is the closest thing the plugin ships.
   ["black metal"] = "black-metal:darkthrone",
@@ -88,6 +91,31 @@ end
 
 loaders["afterglow"] = function()
   require("config.afterglow").load(TRANSPARENT)
+end
+
+loaders["cassette-tape"] = function()
+  require("config.cassette_tape").load(TRANSPARENT)
+end
+
+--- Loaders whose palette is light. Every other loader is dark.
+local light = {
+  ["cassette-tape"] = true,
+}
+
+--- Reset to a blank slate with 'background' matching the incoming theme.
+---
+--- Has to happen before the loader runs, not after: setting 'background'
+--- while `g:colors_name` is set makes neovim re-source that colorscheme, and
+--- tokyonight's own `:colorscheme tokyonight` picks its `day` style whenever
+--- 'background' is light. So switching Cassette Tape -> Hacktober without
+--- this would land on tokyonight-day, and the reverse would stay dark.
+--- `hi clear` drops the outgoing theme's groups and unsets `g:colors_name`,
+--- so the 'background' change that follows has nothing to re-source.
+---@param is_light boolean
+local function prepare(is_light)
+  vim.cmd("hi clear")
+  vim.g.colors_name = nil
+  vim.o.background = is_light and "light" or "dark"
 end
 
 --- Read the active theme out of ghostty's config.
@@ -160,6 +188,7 @@ function M.apply(opts)
   local loader = name and loaders[name]
 
   if loader then
+    prepare(light[name] == true)
     local ok, err = pcall(loader, arg)
     if ok then
       if opts.notify then
@@ -181,6 +210,7 @@ function M.apply(opts)
 
   -- Fall back to the one theme that is definitely installed rather than
   -- leaving neovim on `default`.
+  prepare(false)
   pcall(loaders["black-metal"], "bathory")
   return false
 end

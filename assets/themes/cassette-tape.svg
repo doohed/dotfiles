@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="312" viewBox="0 0 560 312">
+<rect width="560" height="312" rx="14" fill="#fff7ed"/>
+<rect x="0.5" y="0.5" width="559" height="311" rx="14" fill="none" stroke="#00000014"/>
+<g font-family="JetBrains Mono, SF Mono, Menlo, Consolas, monospace">
+<circle cx="30" cy="26" r="6" fill="#ff5f57"/>
+<circle cx="48" cy="26" r="6" fill="#febc2e"/>
+<circle cx="66" cy="26" r="6" fill="#28c840"/>
+<text x="280.0" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#2b1b12">Cassette Tape</text>
+<text x="536" y="31" text-anchor="end" font-size="11" fill="#866b58">light</text>
+<text x="52" y="68" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 1  </tspan><tspan fill="#866b58">-- side A, track one</tspan></text>
+<text x="52" y="89" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 2  </tspan><tspan fill="#7c2d12">local</tspan><tspan fill="#2b1b12"> </tspan><tspan fill="#7c2d12">function</tspan><tspan fill="#2b1b12"> </tspan><tspan fill="#0f766e">play</tspan><tspan fill="#514339">(</tspan><tspan fill="#514339">track</tspan><tspan fill="#514339">, </tspan><tspan fill="#514339">speed</tspan><tspan fill="#514339">)</tspan></text>
+<text x="52" y="110" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 3  </tspan><tspan fill="#2b1b12">  </tspan><tspan fill="#7c2d12">local</tspan><tspan fill="#2b1b12"> label = </tspan><tspan fill="#3f6212">"Side "</tspan><tspan fill="#514339"> .. </tspan><tspan fill="#514339">track</tspan><tspan fill="#514339">.</tspan><tspan fill="#6b4f3f">side</tspan></text>
+<text x="52" y="131" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 4  </tspan><tspan fill="#2b1b12">  </tspan><tspan fill="#7c2d12">if</tspan><tspan fill="#2b1b12"> </tspan><tspan fill="#514339">speed</tspan><tspan fill="#514339"> &gt; </tspan><tspan fill="#be123c">1.5</tspan><tspan fill="#2b1b12"> </tspan><tspan fill="#7c2d12">then</tspan></text>
+<text x="52" y="152" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 5  </tspan><tspan fill="#2b1b12">    </tspan><tspan fill="#7c2d12">return</tspan><tspan fill="#2b1b12"> </tspan><tspan fill="#0f766e">rewind</tspan><tspan fill="#514339">(</tspan><tspan fill="#514339">track</tspan><tspan fill="#514339">, </tspan><tspan fill="#be123c">42</tspan><tspan fill="#514339">)</tspan></text>
+<text x="52" y="173" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 6  </tspan><tspan fill="#2b1b12">  </tspan><tspan fill="#7c2d12">end</tspan></text>
+<text x="52" y="194" font-size="13.5" xml:space="preserve"><tspan fill="#866b58" opacity="0.6"> 7  </tspan><tspan fill="#7c2d12">end</tspan></text>
+<rect x="24.0" y="230" width="57.0" height="26" rx="5" fill="#514339" stroke="#00000014"/>
+<rect x="89.0" y="230" width="57.0" height="26" rx="5" fill="#b91c1c" stroke="#00000014"/>
+<rect x="154.0" y="230" width="57.0" height="26" rx="5" fill="#3f6212" stroke="#00000014"/>
+<rect x="219.0" y="230" width="57.0" height="26" rx="5" fill="#be123c" stroke="#00000014"/>
+<rect x="284.0" y="230" width="57.0" height="26" rx="5" fill="#7c2d12" stroke="#00000014"/>
+<rect x="349.0" y="230" width="57.0" height="26" rx="5" fill="#0f766e" stroke="#00000014"/>
+<rect x="414.0" y="230" width="57.0" height="26" rx="5" fill="#b45309" stroke="#00000014"/>
+<rect x="479.0" y="230" width="57.0" height="26" rx="5" fill="#6b4f3f" stroke="#00000014"/>
+<rect x="24.0" y="262" width="57.0" height="26" rx="5" fill="#c4b39a" stroke="#00000014"/>
+<rect x="89.0" y="262" width="57.0" height="26" rx="5" fill="#941616" stroke="#00000014"/>
+<rect x="154.0" y="262" width="57.0" height="26" rx="5" fill="#324e0e" stroke="#00000014"/>
+<rect x="219.0" y="262" width="57.0" height="26" rx="5" fill="#9c0f31" stroke="#00000014"/>
+<rect x="284.0" y="262" width="57.0" height="26" rx="5" fill="#63240e" stroke="#00000014"/>
+<rect x="349.0" y="262" width="57.0" height="26" rx="5" fill="#0c5e58" stroke="#00000014"/>
+<rect x="414.0" y="262" width="57.0" height="26" rx="5" fill="#904207" stroke="#00000014"/>
+<rect x="479.0" y="262" width="57.0" height="26" rx="5" fill="#2b1b12" stroke="#00000014"/>
+</g></svg>
