@@ -81,17 +81,3 @@ LazyVim, plus:
 ### `fastfetch/`
 Custom braille logo and boxed hardware/software sections, coloured in the
 Atlas Ragnarok palette.
-
-## Install
-
-```sh
-git clone https://github.com/doohed/dotfiles ~/code/dotfiles
-cd ~/code/dotfiles
-for d in ghostty nvim fish fastfetch; do
-  ln -sfn "$PWD/$d" ~/.config/$d   # back up anything already there first
-done
-```
-
-Needs: [Ghostty](https://ghostty.org), Neovim 0.10+, fish, fastfetch, a Nerd
-Font, plus `fzf`, `zoxide`, `eza` and `bat` for the shell extras. Inside fish,
-`fisher update` installs tide. Neovim installs its plugins on first launch.
